@@ -44,6 +44,7 @@ author:
 
 # Site Footer (reuses the author links defined above)
 footer:
+  since: "2014"
   links:
     - *email
     - *github
