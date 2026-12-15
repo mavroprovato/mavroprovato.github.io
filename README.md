@@ -1,17 +1,25 @@
 # Public website
 
-This repository generates the https://www.mavroprovato.net site. The site is generated with
-[Jekyll](https://jekyllrb.com/). After you install Jekyll, you need to run the following command in order to build the
-website:
+Source for https://www.mavroprovato.net, built with [Jekyll](https://jekyllrb.com/) and the
+[Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme.
+
+## Local development
+
+Requires the Ruby version in `.ruby-version` (e.g. via `rvm install ruby-4.0.10`). Then install the dependencies:
 
 ```shell
-jekyll build
+bundle install
 ```
 
-Then run the following command:
+Run a local server with live reload:
 
 ```shell
-jekyll serve
+jekyll serve --livereload
 ```
 
-The site will be available at http://localhost:4000
+The site will be available at http://localhost:4000. Restart the server after changing `_config.yml`.
+
+## Deployment
+
+Every push to `master` builds and deploys the site to GitHub Pages via
+[GitHub Actions](.github/workflows/pages.yml).
