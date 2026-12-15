@@ -1,5 +1,4 @@
 ---
-permalink: /notes/postgresql
 title: "PostgreSQL"
 ---
 

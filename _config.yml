@@ -72,6 +72,12 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # _pages/notes: each file becomes /notes/<filename> and is listed on /notes/
+  - scope:
+      path: "_pages/notes"
+      type: pages
+    values:
+      permalink: /notes/:basename
 
 # Sass: hide deprecation warnings that come from the theme's own stylesheets
 sass:
