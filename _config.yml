@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Theme Settings
-remote_theme: "mmistakes/minimal-mistakes"
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "dark"
 
 # Site Settings
@@ -15,6 +15,8 @@ title: "mavroprovato"
 subtitle: "A small corner at the edge of the internet."
 name: "Kostas Kokkoros"
 description: "A small corner at the edge of the internet."
+url: "https://www.mavroprovato.net"
+repository: "mavroprovato/mavroprovato.github.io"
 
 # Site Author
 author:
@@ -74,6 +76,9 @@ footer:
 include:
   - .htaccess
   - _pages
+exclude:
+  - README.md
+  - LICENSE
 
 # Conversion
 markdown: kramdown
@@ -82,22 +87,13 @@ lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-# Plugins (previously gems:)
+# Plugins
 plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-  - jekyll-include-cache
-
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
   - jekyll-include-cache
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 defaults:
   # _pages
@@ -107,3 +103,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+
+# Sass: hide deprecation warnings that come from the theme's own stylesheets
+sass:
+  quiet_deps: true
+  silence_deprecations: ["import", "global-builtin", "slash-div", "color-functions"]
