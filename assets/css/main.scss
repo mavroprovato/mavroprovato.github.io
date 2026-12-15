@@ -5,6 +5,12 @@ search: false
 
 @charset "utf-8";
 
+// Fonts: IBM Plex Sans for text, Space Grotesk for headings, IBM Plex Mono for code.
+// Loaded in _includes/head/custom.html; the rest is the theme's fallback stack.
+$sans-serif: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$monospace: "IBM Plex Mono", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+$header-font-family: "Space Grotesk", $sans-serif;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
