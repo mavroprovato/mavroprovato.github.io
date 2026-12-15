@@ -1,4 +1,47 @@
 ---
 layout: home
 author_profile: true
+
+# Project cards, shown where the feature_row include appears below.
+feature_row:
+  - title: "fuelpricesgr"
+    excerpt: "API exposing fuel prices for Greece"
+    url: "https://github.com/mavroprovato/fuelpricesgr"
+    btn_label: "View on GitHub"
+    btn_class: "btn--primary"
+  - title: "fuelpricesgr-frontend"
+    excerpt: 'Front end for the fuelpricesgr API. Live <a href="https://fuelpricesgr.mavroprovato.net">here</a>'
+    url: "https://github.com/mavroprovato/fuelpricesgr-frontend"
+    btn_label: "View on GitHub"
+    btn_class: "btn--primary"
+  - title: "collection-manager"
+    url: "https://github.com/mavroprovato/collection-manager"
+    excerpt: "Manage a local music collection"
+    btn_label: "View on GitHub"
+    btn_class: "btn--primary"
+  - title: "stackexchange-django"
+    url: "https://github.com/mavroprovato/stackexchange-django"
+    excerpt: "Django application using StackExchange data"
+    btn_label: "View on GitHub"
+    btn_class: "btn--primary"
+  - title: "imdb-rails"
+    url: "https://github.com/mavroprovato/imdb-rails"
+    excerpt: "A Ruby on Rails application using the public IMDb data"
+    btn_label: "View on GitHub"
+    btn_class: "btn--primary"
 ---
+
+<h1>The black sheep of the internet</h1>
+
+<p>
+  This is a small place at the edge of the internet, where you can find more about me. If you are wondering what the
+  heck mavroprovato means, well, it's Greek for black sheep.
+</p>
+
+<p>
+  I enjoy building software that is reliable, well-structured, performant, and genuinely useful. I care as much about
+  clean, maintainable code as about the problem it solves. I like working across the whole stack, picking the right tool
+  for the job, and learning something new with every project. Below is some of my open source work.
+</p>
+
+{% include feature_row %}
