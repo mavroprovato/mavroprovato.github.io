@@ -1,6 +1,6 @@
 ---
 permalink: /notes/postgresql
-title: "Postgresql"
+title: "PostgreSQL"
 ---
 
 ## Installation

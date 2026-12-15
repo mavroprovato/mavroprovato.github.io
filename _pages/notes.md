@@ -3,4 +3,4 @@ permalink: /notes/
 title: "Notes"
 ---
 
-[Postgresql](/notes/postgresql)
+[PostgreSQL](/notes/postgresql)
